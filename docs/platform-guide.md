@@ -1,16 +1,13 @@
-# Platform guide — نظام التصميم والنشر
-## التصميم
-- shared/js/theme-config.js: الافتراضي لجميع المستخدمين الذين لا يملكون إعدادات محلية.
-- shared/css/design-system.css: ألوان وCSS tokens والمكونات والحركة والاستجابة والشاشات الصغيرة والطباعة.
-- shared/css/tailwind.css: CSS utilities مبني مسبقاً بواسطة Tailwind 4.1.10.
-- shared/js/theme.js: لوحة الإعدادات، 5 لوحات ألوان، فاتح/داكن، حجم الخط، كثافة، تعطيل الحركة، تصدير الإعدادات. LocalStorage يحفظ اختيار المستخدم على الجهاز نفسه.
-لجعل اختيارك افتراضياً: اختر Theme ثم Export واستبدل theme-config.js بالملف المصدّر. هذا لا يفرض اختيارك على من سبق أن اختار إعدادات محلية؛ يمكنه Reset.
-## النشر
-لا يوجد workflow مخصص. اختر Settings → Pages → Deploy from a branch → main → /(root). تحقق من رابط الموقع بعد النشر. GitHub Pages قد يستخدم آلية نشر داخلية. يمكن أيضاً الاستضافة على أي خادم static.
-## SEO / AEO / GEO
-HTML دلالي بالعربية، عناوين وأوصاف مستقلة، canonical، Open Graph وTwitter metadata، sitemap.xml، وJSON-LD Course وLearningResource وBreadcrumbList. أجوبة مباشرة مرئية، مصطلحات إنجليزية واضحة، أمثلة أصلية ومراجع رسمية. لا نعد بنتيجة ترتيب أو ظهور في إجابات AI. لا حاجة إلى FAQ rich result أو ملف llms.txt لإدراج Google. 
-أرسل sitemap إلى Google Search Console بعد النشر والتحقق من الملكية؛ لم يتم ذلك تلقائياً. robots.txt على مسار مشروع لا يتحكم في المضيف كله؛ لا توجد قواعد منع فهرسة في الصفحات.
-## إنشاء Lab جديد
-انسخ labs/lab-01 كقالب، غيّر ID/مفاتيح LocalStorage والمسارات والعناوين والـ canonical والـ JSON-LD، واستبدل المحتوى والمحاكاة والتمارين. أضف الرابط للصفحة الرئيسية وsitemap. أبق الأكواد والمخططات داخل مجلد المعمل. لا تنشر حلول تقييمات سرية أو بيانات الطلاب.
-## الوصول والاختبار
-اختبر لوحة المفاتيح، المظهر الفاتح والداكن، التباين وحجم الخط، البروجكتور والجوال، وإيقاف الحركة. المحاكاة تعليمية وليست مترجم C#.
+# Saher Learn — Design System
+## Owner-only themes
+Students do not see a theme picker. Edit shared/js/theme-config.js to select preset, light/dark mode, font scale, motion, density, and optional color overrides. shared/css/theme.css contains the palettes. The configuration is applied centrally, not stored in localStorage. The projector and fullscreen controls only change the current view.
+## Structure
+Each lab remains self-contained under labs/lab-XX. Shared base.css provides primitives, design-system.css provides layout and components, theme.css defines tokens, and tailwind.css contains prebuilt utilities. Lab-specific diagrams and scripts stay in the lab.
+## Interaction
+Lab 01 includes a reference visualizer (new/new versus b=a), clickable event stages and auto-play/pause, animated data flow, existing debugger and quiz, and progress stored locally. These are JavaScript simulations, not a C# runtime.
+## Deployment
+Static GitHub Pages from main / root, no custom workflow. No CDN required for runtime. Preserve relative links. npm install and npm run build locally only if Tailwind utilities change. The existing prebuilt utilities are retained.
+## SEO
+Canonical, Open Graph, JSON-LD and sitemap preserved. Change them together when the final domain is active. No SEO or AI ranking guarantee.
+## Accessibility
+Responsive layout, keyboard focus, reduced motion, semantic headings and controls. Verify in real devices and browser before classroom deployment.
