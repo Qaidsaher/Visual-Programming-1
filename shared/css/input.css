@@ -1,3 +1,5 @@
-@import "tailwindcss";
+@theme { --spacing: .25rem; --breakpoint-md: 48rem; --breakpoint-lg: 64rem; --font-weight-bold: 700; }
 @source "../../index.html";
 @source "../../labs";
+@source "../js";
+@tailwind utilities;

@@ -5,7 +5,7 @@
     "build": "tailwindcss -i ./shared/css/input.css -o ./shared/css/tailwind.css --minify"
   },
   "devDependencies": {
-    "tailwindcss": "^4.0.0",
-    "@tailwindcss/cli": "^4.0.0"
+    "tailwindcss": "4.1.10",
+    "@tailwindcss/cli": "4.1.10"
   }
 }

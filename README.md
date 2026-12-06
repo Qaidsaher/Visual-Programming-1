@@ -1,17 +1,17 @@
-# Visual Programming 1 | جامعة إب
+# Visual Programming 1 — جامعة إب
+منهج إلكتروني تفاعلي للمستوى الرابع — CS & IT.
 
-منصة المعامل التفاعلية — المستوى الرابع، علوم الحاسوب وتقنية المعلومات.
+- [الموقع](https://qaidsaher.github.io/Visual-Programming-1/)
+- [Lab 01](labs/lab-01/README.md)
+- [دليل المدرس](labs/lab-01/teacher-guide.md)
+- [إدارة التصميم والنشر](docs/platform-guide.md)
 
-## المعامل
-- [Lab 01 — From OOP to Windows Forms](labs/lab-01/README.md)
-- [الموقع التعليمي](https://qaidsaher.github.io/Visual-Programming-1/)
+## النشر دون Workflow مخصص
+Settings → Pages → Deploy from a branch → main → /(root) → Save.
+ملف .nojekyll موجود وCSS مبني مسبقاً. GitHub قد يشغّل آلية Pages الداخلية للنشر، ولكن لا حاجة إلى workflow مخصص أو npm في الاستضافة.
 
-## تشغيل محلي
-يتطلب Node.js. نفّذ `npm install` ثم `npm run build` وافتح `index.html` في المتصفح. بعد البناء لا يحتاج الموقع إلى الإنترنت. جميع المحاكاة تعليمية بـ JavaScript ولا تنفذ C# فعلياً.
-
-## النشر
-في Settings → Pages → Source اختر GitHub Actions. شغّل workflow النشر من Actions إذا لزم.
-إن لم يتوفر workflow: نفّذ البناء محلياً، ارفع shared/css/tailwind.css، ثم اختر Deploy from a branch → main → /(root).
-
-## الهيكل
-كل معمل مستقل في labs/lab-XX ويحتوي الشرح، التفاعل، الرسومات، التمارين والأكواد. لا ترفع بيانات الطلاب أو درجاتهم إلى المستودع العام.
+## التشغيل محلياً
+نزّل المستودع وافتح index.html. لا يلزم الإنترنت للمحتوى التفاعلي الأساسي؛ الروابط الخارجية تحتاج اتصالاً.
+Tailwind CSS v4.1.10: ملف utilities مبني مسبقاً في shared/css/tailwind.css. إذا غيرت utility classes نفّذ npm install ثم npm run build محلياً وارفع CSS الناتج. لا حاجة إلى CDN.
+الإعدادات المركزية: shared/js/theme-config.js وshared/css/design-system.css. جميع المعامل مستقلة تحت labs/.
+المحاكاة تعليمية، وليست تنفيذ C# فعلياً. لا تنشر بيانات الطلاب أو درجاتهم في المستودع العام.
