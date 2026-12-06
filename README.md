@@ -1,11 +1,17 @@
 # Visual Programming 1 | جامعة إب
 
-منصة المعامل التفاعلية لطلاب المستوى الرابع — علوم الحاسوب وتقنية المعلومات.
+منصة المعامل التفاعلية — المستوى الرابع، علوم الحاسوب وتقنية المعلومات.
 
+## المعامل
 - [Lab 01 — From OOP to Windows Forms](labs/lab-01/README.md)
-- [Course website](https://qaidsaher.github.io/Visual-Programming-1/)
+- [الموقع التعليمي](https://qaidsaher.github.io/Visual-Programming-1/)
 
-## التشغيل
-بعد رفع ملفات المنصة: `Settings → Pages`، اختر GitHub Actions للنشر. للتطوير المحلي استخدم `npm install` ثم `npm run build` وافتح `index.html`.
+## تشغيل محلي
+يتطلب Node.js. نفّذ `npm install` ثم `npm run build` وافتح `index.html` في المتصفح. بعد البناء لا يحتاج الموقع إلى الإنترنت. جميع المحاكاة تعليمية بـ JavaScript ولا تنفذ C# فعلياً.
 
-المحاكاة التعليمية في المتصفح ليست بيئة تنفيذ C#؛ نفّذ المشاريع باستخدام Visual Studio على Windows.
+## النشر
+في Settings → Pages → Source اختر GitHub Actions. شغّل workflow النشر من Actions إذا لزم.
+إن لم يتوفر workflow: نفّذ البناء محلياً، ارفع shared/css/tailwind.css، ثم اختر Deploy from a branch → main → /(root).
+
+## الهيكل
+كل معمل مستقل في labs/lab-XX ويحتوي الشرح، التفاعل، الرسومات، التمارين والأكواد. لا ترفع بيانات الطلاب أو درجاتهم إلى المستودع العام.
