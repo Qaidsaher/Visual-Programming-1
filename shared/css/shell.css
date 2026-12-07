@@ -56,3 +56,6 @@ html{scroll-padding-top:calc(var(--shell-height) + 15px)}
 
 /* Keep the compact toolbar usable at 320px and with enlarged text. */
 @media(max-width:420px){.shell-topbar{min-height:var(--shell-height)}.shell-header .shell-actions{width:100%;flex-wrap:wrap;justify-content:space-between;gap:0}.shell-header .shell-action-group{gap:1px}.shell-header .shell-action{width:44px;min-width:44px}.shell-footer .shell-footer-actions{justify-content:flex-start}.shell-header .shell-action-group:first-child .shell-action:first-child::after{inset-inline-start:0;inset-inline-end:auto}.shell-footer .shell-action:first-child::after{inset-inline-start:0;inset-inline-end:auto}.shell-footer .shell-wordmark b{font-size:15px}}.shell-header .shell-action[aria-current=page]{box-shadow:inset 0 -2px 0 var(--accent)}.shell-footer .shell-action[aria-current=page]{box-shadow:inset 0 -2px 0 var(--accent)}
+
+/* Let the branding breathe while keeping navigation reachable on touch screens. */
+@media (min-width:421px) and (max-width:600px){.shell-header .shell-action-group:first-child{display:flex}.shell-header .shell-topbar{flex-wrap:wrap}.shell-header .shell-actions{margin-inline-start:auto}.lesson-app .shell-header .shell-action-group:first-child{display:none}}@media(max-width:850px){.shell-header .shell-wordmark b{letter-spacing:.025em}}
