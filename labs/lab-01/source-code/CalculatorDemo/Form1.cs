@@ -29,7 +29,7 @@ namespace Lab01
         {
             double x = Convert.ToDouble(txtFirst.Text);
             double y = Convert.ToDouble(txtSecond.Text);
-            if (y == 0) { MessageBox.Show("Cannot divide by zero."); return; }
+            if (y == 0) { MessageBox.Show("لا يمكن القسمة على صفر."); return; }
             lblResult.Text = (x / y).ToString();
         }
         private void btnClear_Click(object sender, EventArgs e)

@@ -11,3 +11,6 @@ body.presentation,body.light.presentation{font-size:calc(21px * var(--font-scale
 
 :root[data-preset=violet]{--bg:#f7f5fc;--panel:#fff;--ink:#221a36;--muted:#625873;--line:#e4dcef;--accent:#6d28d9;--accent-strong:#6d28d9;--accent-soft:#f0e9ff;--surface:#f5f1fb;--shadow:0 12px 40px #3420500d}
 :root[data-preset=violet][data-mode=dark]{--bg:#141020;--panel:#211a32;--ink:#f4efff;--muted:#c0b4d4;--line:#473956;--accent:#d8b4fe;--accent-strong:#6d28d9;--accent-soft:#36264e;--surface:#2a203e}
+
+/* Shared gradients; preset changes propagate without editing individual labs. */
+:root{--brand-gradient:linear-gradient(125deg,var(--accent-strong),color-mix(in srgb,var(--accent-strong) 75%,#a78bfa));--hero-accent:#e0e7ff;--hero-gradient:radial-gradient(ellipse at 12% 15%,color-mix(in srgb,var(--accent-strong) 35%,transparent),transparent 58%),linear-gradient(140deg,#17243a,#222a43);--receipt-gradient:linear-gradient(145deg,#17243a,#252c46)}:root[data-preset=violet]{--brand-gradient:linear-gradient(125deg,#6d28d9,#7c3aed);--hero-accent:#e1caff;--hero-gradient:radial-gradient(ellipse at 12% 15%,#6d28d94c,transparent 58%),linear-gradient(140deg,#1b1234,#2c1e49 60%,#17132d);--receipt-gradient:radial-gradient(ellipse at 0% 0%,#6d28d945,transparent 65%),#211733}
