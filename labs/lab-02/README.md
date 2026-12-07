@@ -9,3 +9,6 @@
 
 ## التعمق
 مقارنة int وfloat وdouble وdecimal، مختبر دقة الأعداد، القسمة والتحويل الصريح والتقريب، وسجل TextChanged وCheckedChanged. الأقسام المتقدمة إثرائية ويمكن تجاوزها في الحصة. 22 خطوة و12 سؤالاً تفاعلياً.
+
+## ComboBox
+ست خطوات: Items وDropDownStyle وخصائص الاختيار، الأحداث، ربط Product، مشروع كتالوج، وتحديات. الملفات source-code/frmCatalog.cs وProduct.cs نماذج Code-behind تحتاج Designer بالأسماء المبينة. 28 خطوة و17 سؤالاً؛ المحتوى المتقدم اختياري في ساعتين.
