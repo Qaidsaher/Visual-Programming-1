@@ -15,3 +15,5 @@ Settings → Pages → Deploy from a branch → main → /(root) → Save.
 Tailwind CSS v4.1.10: ملف utilities مبني مسبقاً في shared/css/tailwind.css. إذا غيرت utility classes نفّذ npm install ثم npm run build محلياً وارفع CSS الناتج. لا حاجة إلى CDN.
 الإعدادات المركزية: shared/js/theme-config.js وshared/css/theme.css؛ لا توجد لوحة ثيم للطلاب. جميع المعامل مستقلة تحت labs/.
 المحاكاة تعليمية، وليست تنفيذ C# فعلياً. لا تنشر بيانات الطلاب أو درجاتهم في المستودع العام.
+
+- [Lab 02 — تطبيقات آمنة وتفاعلية](labs/lab-02/README.md)

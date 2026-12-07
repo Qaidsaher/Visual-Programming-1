@@ -1,2 +1,9 @@
-# Lab 02 — Safe and Interactive Applications
-قيد الإعداد: TryParse، Input Validation، RadioButton، CheckBox، GroupBox، Mini POS.
+# Lab 02 — Safe & Interactive Applications
+[افتح المعمل التفاعلي](https://qaidsaher.github.io/Visual-Programming-1/labs/lab-02/)
+
+مدة المعمل 120 دقيقة. التحويل الآمن وInput Validation وout وGuard Clause وMessageBox وDialogResult وRadioButton وGroupBox وCheckBox، ثم Mini POS. يعمل HTML وCSS وJavaScript دون CDN. افتح index.html محلياً بعد تنزيل المستودع كاملاً.
+
+- [كود الفورم](source-code/frmSales.cs) — Code-behind، أنشئ الأدوات بالمسميات الموضحة داخل المعمل واربط Click في Designer. ليس مشروعاً مستقلاً قابلاً للبناء دون Designer.
+- [دليل الإلقاء](teacher-guide.md) — محتوى عام، لا يضم بيانات الطلاب.
+
+المحاكاة لا تنفذ C#؛ الأرقام العشرية تستخدم JavaScript وتُعرض إلى منزلتين، بينما المشروع الحقيقي يستخدم decimal والثقافة الحالية لـ .NET.
