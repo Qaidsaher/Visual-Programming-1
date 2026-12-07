@@ -4,6 +4,5 @@
 مدة المعمل 120 دقيقة. التحويل الآمن وInput Validation وout وGuard Clause وMessageBox وDialogResult وRadioButton وGroupBox وCheckBox، ثم Mini POS. يعمل HTML وCSS وJavaScript دون CDN. افتح index.html محلياً بعد تنزيل المستودع كاملاً.
 
 - [كود الفورم](source-code/frmSales.cs) — Code-behind، أنشئ الأدوات بالمسميات الموضحة داخل المعمل واربط Click في Designer. ليس مشروعاً مستقلاً قابلاً للبناء دون Designer.
-- [دليل الإلقاء](teacher-guide.md) — محتوى عام، لا يضم بيانات الطلاب.
 
 المحاكاة لا تنفذ C#؛ الأرقام العشرية تستخدم JavaScript وتُعرض إلى منزلتين، بينما المشروع الحقيقي يستخدم decimal والثقافة الحالية لـ .NET.

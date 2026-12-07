@@ -3,7 +3,6 @@
 
 - [الموقع](https://qaidsaher.github.io/Visual-Programming-1/)
 - [Lab 01](labs/lab-01/README.md)
-- [دليل المدرس](labs/lab-01/teacher-guide.md)
 - [إدارة التصميم والنشر](docs/platform-guide.md)
 
 ## النشر دون Workflow مخصص

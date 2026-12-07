@@ -8,6 +8,8 @@ namespace Lab02
         public frmSales()
         {
             InitializeComponent();
+            RightToLeft = RightToLeft.Yes;
+            RightToLeftLayout = true;
             rdoNoDiscount.Checked = true;
         }
 
@@ -19,7 +21,7 @@ namespace Lab02
             if (!decimal.TryParse(txtPrice.Text, out decimal price)
                 || price <= 0 || price > 1000000000m)
             {
-                MessageBox.Show("Invalid price");
+                MessageBox.Show("السعر غير صالح");
                 txtPrice.Focus();
                 txtPrice.SelectAll();
                 return;
@@ -28,7 +30,7 @@ namespace Lab02
             if (!int.TryParse(txtQuantity.Text, out int quantity)
                 || quantity <= 0 || quantity > 10000)
             {
-                MessageBox.Show("Invalid quantity");
+                MessageBox.Show("الكمية غير صالحة");
                 txtQuantity.Focus();
                 txtQuantity.SelectAll();
                 return;
@@ -49,7 +51,7 @@ namespace Lab02
             lblSubtotal.Text = subtotal.ToString("N2");
             lblDiscount.Text = discount.ToString("N2");
             lblServices.Text = services.ToString("N2");
-            lblTotal.Text = total.ToString("N2") + " YER";
+            lblTotal.Text = total.ToString("N2") + " ريال يمني";
         }
 
         private void btnClear_Click(object sender, EventArgs e)
@@ -65,7 +67,7 @@ namespace Lab02
 
         private void btnExit_Click(object sender, EventArgs e)
         {
-            if (MessageBox.Show("Exit?", "Confirmation",
+            if (MessageBox.Show("هل تريد الخروج؟", "تأكيد الخروج",
                 MessageBoxButtons.YesNo, MessageBoxIcon.Question)
                 == DialogResult.Yes) Close();
         }

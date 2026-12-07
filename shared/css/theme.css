@@ -8,3 +8,6 @@
 body,body.light{--local:initial;background:var(--bg);color:var(--ink);font-size:calc(16px * var(--font-scale));color-scheme:inherit}body.light{--bg:inherit;--panel:inherit;--ink:inherit;--muted:inherit;--line:inherit;--accent:inherit}
 
 body.presentation,body.light.presentation{font-size:calc(21px * var(--font-scale))}
+
+:root[data-preset=violet]{--bg:#f7f5fc;--panel:#fff;--ink:#221a36;--muted:#625873;--line:#e4dcef;--accent:#6d28d9;--accent-strong:#6d28d9;--accent-soft:#f0e9ff;--surface:#f5f1fb;--shadow:0 12px 40px #3420500d}
+:root[data-preset=violet][data-mode=dark]{--bg:#141020;--panel:#211a32;--ink:#f4efff;--muted:#c0b4d4;--line:#473956;--accent:#d8b4fe;--accent-strong:#6d28d9;--accent-soft:#36264e;--surface:#2a203e}
