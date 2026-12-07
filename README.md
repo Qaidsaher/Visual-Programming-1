@@ -1,5 +1,5 @@
 # Visual Programming 1 — جامعة إب
-منهج إلكتروني تفاعلي للمستوى الرابع — CS & IT.
+منهج إلكتروني تفاعلي للمستوى الثاني — CS & IT.
 
 - [الموقع](https://qaidsaher.github.io/Visual-Programming-1/)
 - [Lab 01](labs/lab-01/README.md)
@@ -16,3 +16,5 @@ Tailwind CSS v4.1.10: ملف utilities مبني مسبقاً في shared/css/tai
 المحاكاة تعليمية، وليست تنفيذ C# فعلياً. لا تنشر بيانات الطلاب أو درجاتهم في المستودع العام.
 
 - [Lab 02 — تطبيقات آمنة وتفاعلية](labs/lab-02/README.md)
+
+- [استضافة مستقلة واختبار الوصول](docs/deployment.md)
