@@ -1,5 +1,5 @@
 # Lab 01 — From OOP to Visual Programming
-جامعة إب — المستوى الرابع — 120 دقيقة
+جامعة إب — المستوى الثاني — 120 دقيقة
 
 [المحاضرة التفاعلية](https://qaidsaher.github.io/Visual-Programming-1/labs/lab-01/) · [تمارين الطالب](exercises/student.md) · [كود المشروع](source-code/CalculatorDemo/) 
 

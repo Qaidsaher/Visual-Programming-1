@@ -1,0 +1,2 @@
+# استضافة مستقلة واختبار الوصول
+المستودع يبقى مصدر الكود. يمكن نشر نسخة ثابتة عبر Cloudflare Pages من Git integration دون GitHub Actions. اختر main وFramework preset: None وBuild command: exit 0 وBuild output directory: . (CSS مبني مسبقاً). لا تغيّر DNS قبل اختبار نطاق الاستضافة من اليمن. بعد النجاح، أضف learn.saherqaid.me في Custom domains أولاً، ثم CNAME لدى مزود DNS إلى عنوان Pages المعروض. لا حاجة إلى نقل تسجيل saherqaid.me. بديل: توزيع ZIP عبر قناة متاحة للطلاب، أو استضافة محلية داخل الجامعة.
